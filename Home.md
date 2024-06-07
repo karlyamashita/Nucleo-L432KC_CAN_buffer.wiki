@@ -18,8 +18,10 @@ This project will show you two technics on how to save CAN messages and UART mes
 1. [NUCLEO_L432KC](https://amzn.to/4bTMLtt)
 
 ## Software
-1. [Docklight](https://docklight.de/)
-2. 
+1. [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
+2. [Docklight](https://docklight.de/)
 
 ## Starting a new STM32CubeIDE project
 1. 
+
+# Document still in progress
