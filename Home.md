@@ -20,6 +20,7 @@ This project will show you two technics on how to save CAN messages and UART mes
 ## Software
 1. [STM32CubeIDE](https://www.st.com/en/development-tools/stm32cubeide.html)
 2. [Docklight](https://docklight.de/)
+3. The file for Docklight is **STM32G431RB_CAN_Test.ptp** which is included in this repository
 
 ## Starting a new STM32CubeIDE project
 1. 
